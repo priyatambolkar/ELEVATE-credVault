@@ -1,0 +1,514 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fc;
+    color: #17243b;
+    line-height: 1.5;
+}
+h1 {
+    color: #173b78;
+    text-align: center;
+    margin: 56px 16px 0;
+    font-size: clamp(32px, 5vw, 46px);
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 17px;
+    color: #5b6678;
+}
+
+.navbar {
+    min-height: 68px;
+    padding: 12px max(20px, calc((100% - 1120px) / 2));
+    background: #173b78;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar li a:hover,
+.navbar li a:focus-visible {
+    text-decoration: underline;
+}
+
+.hero {
+    max-width: 900px;
+    margin: 110px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 12px 0;
+    font-size: clamp(38px, 7vw, 64px);
+}
+
+.hero p {
+    margin: 14px auto 30px;
+    max-width: 600px;
+    font-size: 19px;
+}
+
+.eyebrow {
+    color: #2672c8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.buttons a {
+    display: inline-block;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.primary-link {
+    background: #2464b4;
+    color: #fff;
+}
+
+.secondary-link {
+    border: 1px solid #cbd6e5;
+    background: #fff;
+    color: #234b80;
+}
+
+.buttons a:hover,
+.admin-actions a:hover {
+    filter: brightness(0.96);
+}
+
+.form-container {
+    width: calc(100% - 32px);
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 28px;
+    border: 1px solid #e1e8f1;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 10px 28px rgba(26, 54, 93, 0.08);
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    color: #25364e;
+    font-weight: 600;
+}
+
+.form-container input:not([type="radio"]),
+.form-container select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd3df;
+    border-radius: 6px;
+    background: #fff;
+    color: #17243b;
+    font: inherit;
+}
+
+.form-container input:not([type="radio"]):focus,
+.form-container select:focus {
+    outline: 3px solid rgba(36, 100, 180, 0.18);
+    border-color: #2464b4;
+}
+
+.gender-group {
+    margin-top: 15px;
+    border: 0;
+}
+
+.gender-group legend {
+    color: #25364e;
+    font-weight: 600;
+}
+
+.gender-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-weight: 400;
+}
+
+.gender-options input {
+    margin: 0;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background: #2464b4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+button:hover {
+    filter: brightness(0.93);
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.admin-page {
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+.admin-header {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.admin-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-actions button,
+.admin-actions .secondary-link {
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #2464b4;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.wide-container {
+    max-width: 900px;
+    overflow-x: auto;
+}
+
+.admin-record {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.record-details {
+    margin: 0 0 12px;
+    text-align: left;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+details {
+    margin: 12px 0;
+}
+
+summary {
+    color: #2464b4;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+details .record-details {
+    margin-top: 10px;
+    white-space: pre-line;
+}
+
+.record-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.record-actions button {
+    flex: 1;
+    margin-top: 0;
+}
+
+.record-actions .secondary-link {
+    flex: 1;
+    text-align: center;
+}
+
+.danger-button {
+    background: #b42318 !important;
+}
+
+.success-button {
+    background: #18794e !important;
+}
+
+.result-success,
+.result-error {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.result-success {
+    background: #e7f7ef;
+    color: #18794e;
+    border: 1px solid #18794e;
+}
+
+.result-error {
+    background: #fff0f0;
+    color: #b42318;
+    border: 1px solid #b42318;
+}
+
+.primary-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.certificate-page {
+    width: calc(100% - 32px);
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.certificate-card {
+    padding: 48px 36px;
+    border: 8px double #2464b4;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 10px 28px rgba(26, 54, 93, 0.08);
+}
+
+.certificate-card h1 {
+    margin: 16px 0 24px;
+    color: #173b78;
+    font-size: clamp(30px, 5vw, 46px);
+}
+
+.certificate-card h2 {
+    margin: 16px 0;
+    color: #2464b4;
+    font-size: clamp(24px, 4vw, 36px);
+    overflow-wrap: anywhere;
+}
+
+.certificate-card p {
+    margin: 10px 0;
+}
+
+.certificate-label {
+    color: #2464b4;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.certificate-meta {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #d5deea;
+}
+
+.certificate-actions {
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+.certificate-actions button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background: #2464b4;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    h1 {
+        margin-top: 50px;
+        font-size: 34px;
+    }
+
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        margin-top: 64px;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-actions,
+    .record-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .admin-actions button,
+    .admin-actions .secondary-link,
+    .record-actions button,
+    .record-actions .secondary-link {
+        width: 100%;
+        text-align: center;
+    }
+
+    .form-container {
+        padding: 22px;
+    }
+
+    .certificate-card {
+        padding: 32px 18px;
+        border-width: 5px;
+    }
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .no-print,
+    #certificateMessage {
+        display: none !important;
+    }
+
+    .certificate-page {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .certificate-card {
+        display: block;
+        min-height: 90vh;
+        padding: 50px 35px;
+        border: 8px double #173b78;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .certificate-card[hidden] {
+        display: none !important;
+    }
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #fff;
+}   
+
+.admin-table {
+    display: table;
+    overflow-wrap: anywhere;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 10px 8px;
+}
+
+.table-action {
+    width: auto !important;
+    margin: 3px 2px !important;
+    padding: 7px 9px !important;
+}
+
+th{
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #173b78;
+    color: #fff;
+}   
+
+td{
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover{
+    background-color: #f1f3f9;
+
+}
+
+.form-container h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color:#243b80;
+}

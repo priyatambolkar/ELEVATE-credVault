@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate - CredVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="no-print">
+        <nav class="navbar">
+            <a class="brand" href="index.html">CredVault</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="verify.html">Verify</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="certificate-page">
+        <p id="certificateMessage" aria-live="polite"></p>
+        <section id="certificateCard" class="certificate-card" hidden>
+            <p class="certificate-label">CREDVAULT CERTIFICATE</p>
+            <h1>Certificate of Achievement</h1>
+            <p>This certificate is proudly presented to</p>
+            <h2 id="certificateHolder"></h2>
+            <p>This certificate was issued after approval of the student's application.</p>
+            <div class="certificate-meta">
+                <p>Certificate ID: <strong id="certificateId"></strong></p>
+                <p>Application ID: <strong id="applicationId"></strong></p>
+                <p>Issue date: <strong id="issueDate"></strong></p>
+            </div>
+        </section>
+        <div class="certificate-actions no-print">
+            <button type="button" id="printButton" hidden>Print / Save as PDF</button>
+        </div>
+    </main>
+
+    <script src="storage.js?v=3"></script>
+    <script src="certificate.js"></script>
+</body>
+</html>
